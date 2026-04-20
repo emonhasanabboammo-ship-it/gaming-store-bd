@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamerX | Pro Gaming Gear</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #050505; color: #fff; font-family: 'Inter', sans-serif; }
+        .neon-border { border: 1px solid #00ff00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.3); }
+        .neon-text { text-shadow: 0 0 8px #00ff00; color: #00ff00; }
+        .gaming-card { background: #111; border: 1px solid #222; transition: 0.4s; }
+        .gaming-card:hover { border-color: #00ff00; transform: scale(1.02); }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="flex justify-between items-center p-6 bg-black/50 backdrop-blur-md sticky top-0 z-50 border-b border-gray-900">
+        <h1 class="text-2xl font-black tracking-tighter neon-text">GAMER<span class="text-white">X</span></h1>
+        <button class="bg-green-600 hover:bg-green-500 px-6 py-2 rounded-full text-black font-bold text-sm transition">SHOP NOW</button>
+    </nav>
+
+    <header class="hero-section h-[70vh] flex flex-col justify-center items-center text-center px-6">
+        <h2 class="text-4xl md:text-7xl font-black mb-4 tracking-tight uppercase">Elevate Your <br><span class="neon-text">Gameplay</span></h2>
+        <p class="text-gray-400 max-w-lg mb-8 text-sm md:text-base">Get the best RGB mechanical keyboards, high-precision mice, and immersive headsets to dominate every lobby.</p>
+        <div class="flex gap-4">
+            <button class="bg-white text-black px-8 py-3 rounded-md font-bold hover:bg-green-500 transition">View Gear</button>
+            <button class="border border-gray-600 px-8 py-3 rounded-md font-bold hover:border-green-500 transition">Join Squad</button>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <h3 class="text-2xl font-bold mb-12 text-center uppercase tracking-widest">Featured <span class="text-green-500">Gear</span></h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="gaming-card p-4 rounded-2xl">
+                <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&q=80&w=1000" alt="Mouse" class="rounded-xl h-48 w-full object-cover mb-4">
+                <h4 class="text-xl font-bold mb-1">Laser Precision Mouse</h4>
+                <p class="text-green-500 font-bold mb-3">$59.00</p>
+                <button class="w-full py-2 rounded-lg bg-gray-800 font-bold text-xs hover:bg-green-600 transition">ADD TO CART</button>
+            </div>
+            <div class="gaming-card p-4 rounded-2xl">
+                <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&q=80&w=1000" alt="Keyboard" class="rounded-xl h-48 w-full object-cover mb-4">
+                <h4 class="text-xl font-bold mb-1">RGB Mechanical Board</h4>
+                <p class="text-green-500 font-bold mb-3">$129.00</p>
+                <button class="w-full py-2 rounded-lg bg-gray-800 font-bold text-xs hover:bg-green-600 transition">ADD TO CART</button>
+            </div>
+            <div class="gaming-card p-4 rounded-2xl">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=1000" alt="Headset" class="rounded-xl h-48 w-full object-cover mb-4">
+                <h4 class="text-xl font-bold mb-1">Pro Surround Audio</h4>
+                <p class="text-green-500 font-bold mb-3">$85.00</p>
+                <button class="w-full py-2 rounded-lg bg-gray-800 font-bold text-xs hover:bg-green-600 transition">ADD TO CART</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-gray-900 text-gray-600 text-xs">
+        <p>&copy; 2026 GAMERX ESPORTS GEAR. ALL RIGHTS RESERVED.</p>
+    </footer>
+</body>
+</html>
+
